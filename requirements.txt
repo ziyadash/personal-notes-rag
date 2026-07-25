@@ -1,0 +1,28 @@
+# Core
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+python-multipart==0.0.12
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# PDF + OCR
+pymupdf==1.24.14
+anthropic==0.40.0
+Pillow==11.0.0
+
+# Embedding + Vector DB
+openai==1.57.2
+chromadb==0.5.23
+
+# Storage
+# sqlite3 is stdlib
+
+# Utilities
+python-dotenv==1.0.1
+tiktoken==0.8.0
+tenacity==9.0.0
+tqdm==4.67.1
+
+# Testing / Dev
+reportlab==4.2.5
+pytest==8.3.4

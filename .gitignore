@@ -1,0 +1,22 @@
+# Environment
+.env
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.egg-info/
+dist/
+build/
+.pytest_cache/
+
+# Data (generated at runtime)
+data/
+.run/
+
+# Node
+frontend/node_modules/
+
+# OS
+.DS_Store

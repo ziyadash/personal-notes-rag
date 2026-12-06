@@ -67,3 +67,7 @@ def test_import_routes_ingest():
 
 def test_import_routes_query():
     import backend.api.routes.query  # noqa: F401
+
+
+def test_import_manifest_walker():
+    import backend.ingest.manifest_walker  # noqa: F401
